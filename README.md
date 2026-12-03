@@ -90,6 +90,10 @@ own product, [open an issue](https://github.com/iranziresponse/nuru-extract/issu
 Please do not attach real documents: they are public. Describe the layout or
 use a made-up copy.
 
+## Author
+
+Built by [Response Iranzi](https://iranzi.spriteteam.com).
+
 ## Licence
 
 Free for your own personal or internal business use. Redistributing or selling
